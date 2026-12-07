@@ -113,7 +113,7 @@ class _ShellState extends State<_Shell> {
         elevation: 0,
         scrolledUnderElevation: 0,
         title: const Row(children: [
-          Icon(Icons.business_rounded, color: AppColors.primary),
+          Image(image: AssetImage('assets/logo.png'), width: 34, height: 34),
           SizedBox(width: 10),
           Text('NHS ERP', style: TextStyle(color: AppColors.navy, fontWeight: FontWeight.bold)),
         ]),
