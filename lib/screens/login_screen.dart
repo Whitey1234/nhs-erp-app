@@ -104,11 +104,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      const Icon(
-                        Icons.business_rounded,
-                        size: 75,
-                        color: Color(0xFF2563EB),
-                      ),
+                      Center(child: Image.asset('assets/logo.png', width: 110, height: 110)),
                       const SizedBox(height: 18),
                       const Text(
                         'NHS ERP',
